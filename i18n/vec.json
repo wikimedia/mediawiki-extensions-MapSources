@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"mapsources": "Fonti cartogràfeghe",
+	"mapsources-summary": "Sta pàjina ła parméte a l’utensa de sercar un łogo (definìo da łe so coordenade) in pì rizorse.\n\nŁa latitùdene, ła lonjitùdene e i paràmetri in pì i ga da èsar separà da vìrgołe.\nI paràmetri i xe fati de un identifegador, del senjo uguałe e de un vałor.\n\nEzénpio: 52° 31′ N, 13° 24′ 30″ E, scale=50000\n\nVien acetà anca el formato [https://wiki.toolserver.org/view/GeoHack GeoHack].",
+	"mapsources-search-legend": "Cata dati e mape inte łe rizorse",
+	"mapsources-coordinate": "Coordenade:",
+	"mapsources-go": "Va",
+	"mapsources-errormsgs": "Mesaji de eror",
+	"mapsources-noparams": "Nissun paràmetro fornìo",
+	"mapsources-incorrectparams": "Paràmetri fornìi sbajà ($1)",
+	"mapsources-incorrectlat": "Latitùdene sbajà",
+	"mapsources-incorrectlong": "Lonjitùdene sbajà",
+	"mapsources-nopage": "Nissuna pàjina de projeto [[{{ns:project}}:$1|$1]] disponìbiłe",
+	"mapsources-outofrange": "Coordenada fora intervàło",
+	"mapsources-math-missing-operand": "Operando mancante",
+	"mapsources-math-incorrect-input": "Dati in entrada sbajà",
+	"mapsources-desc": "[[Special:MapSources|Serca]] dati e mape inte łe rizorse"
+}
