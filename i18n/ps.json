@@ -5,7 +5,18 @@
 		]
 	},
 	"mapsources": "نخشې سرچينې",
+	"mapsources-summary": "دا مخ کارنانو ته اجازه ورکوي چې په څو سرچينو کې (د هغې د همغږۍ له‌خوا تعريف شوی) موقعيت وپلټي.\n\nد ځمک‌لنډوالي، ځمک‌اوږدوالي او زياتي ارزښتونه بايد کامې سره جلا شي.\nارزښتونه د پېژندونکي، مساوي نښې او ارزښت څخه جوړ شوي دي.\n\nد بېلگې په توگه 52° 31′ N، 13° 24′ 30″ E، scale=50000\n\nله دې پرته د [https://wiki.toolserver.org/view/GeoHack GeoHack] بڼه به هم ومنل شي.",
+	"mapsources-search-legend": "په سرچينو کې مالومات او نخشې ومومئ",
+	"mapsources-coordinate": "همغږېتوبونه:",
 	"mapsources-go": "ورځه",
 	"mapsources-errormsgs": "تېروتنې پيغامونه",
-	"mapsources-noparams": "هېڅ پاراميترونه نه دي ورکړل شوي"
+	"mapsources-noparams": "هېڅ پاراميترونه نه دي ورکړل شوي",
+	"mapsources-incorrectparams": "ناسم ارزښتونه ($1) ورکړل شوې دي",
+	"mapsources-incorrectlat": "ناسم ځمک‌لنډوالی",
+	"mapsources-incorrectlong": "ناسم ځمک‌اوږدوالی",
+	"mapsources-nopage": "د هېڅ پروژې [[{{ns:project}}:$1|$1]] مخ شتون نه لري",
+	"mapsources-outofrange": "همغږي له بريده اوښتې",
+	"mapsources-math-missing-operand": "ورک شوی دستور",
+	"mapsources-math-incorrect-input": "ناسم ورکړېينه",
+	"mapsources-desc": "په سرچينو کې اومتوکي او نخشې [[Special:MapSources|پلتل]]"
 }
