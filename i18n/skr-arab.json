@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"mapsources": "نقشہ ماخذ",
+	"mapsources-summary": "ایہ صفحہ صارفین کوں متعدد وسائل وچ ہک جاہ (ایندے نقاط نال تعریف شدہ) ڳولݨ ݙیندا ہے۔ جاہ کیتے درست نقاط ڳولݨ دے بعد، تساں مزید معلومات ڳولݨ کیتے کئی وسائل استعمال کر سڳدے او۔",
+	"mapsources-search-legend": "وسائل وچ ڈیٹا تے نقشے لبھو",
+	"mapsources-coordinate": "نقاط:",
+	"mapsources-go": "ونڄو",
+	"mapsources-errormsgs": "غلطی پیغامات",
+	"mapsources-noparams": "کوئی پیرامیٹر نئیں ݙتے ڳئے",
+	"mapsources-incorrectparams": "غلط پیرامیٹر ($1) ݙتے ڳئے",
+	"mapsources-incorrectlat": "غلط عرض بلد",
+	"mapsources-incorrectlong": "غلط طول بلد",
+	"mapsources-nopage": "کوئی منصوبہ صفحہ [[{{ns:project}}:$1|$1]] دستیاب کائنی",
+	"mapsources-outofrange": "کوآرڈینیٹ حد توں ٻاہر ہے",
+	"mapsources-math-missing-operand": "گم اوپیرینڈ",
+	"mapsources-math-incorrect-input": "غلط ان پٹ",
+	"mapsources-desc": "وسائل وچ [[Special:MapSources|ڳولو]] ڈیٹا اَتے نقشے"
+}
